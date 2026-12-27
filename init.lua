@@ -9,6 +9,7 @@ vim.g.mapleader = ' '
 vim.o.expandtab = true
 vim.o.tabstop = 4
 vim.o.shiftwidth = 4
+vim.o.undofile = true
 
 vim.keymap.set("n", "<leader>y", "<cmd>%y+<cr>", {
     desc = "Copy entire file to clipboard"
